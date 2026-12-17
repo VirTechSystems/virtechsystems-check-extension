@@ -1,13 +1,13 @@
 {
   "upstream_repo": "CyberDrain/Check",
-  "upstream_url": "https://raw.githubusercontent.com/CyberDrain/Check/6e4f04106b95d1dc22d40d9f29dccb7ea842574b/rules/detection-rules.json",
-  "upstream_commit": "6e4f04106b95d1dc22d40d9f29dccb7ea842574b",
+  "upstream_url": "https://raw.githubusercontent.com/CyberDrain/Check/0dbd5c70c1b450db0872fc9141092c4c29ca5152/rules/detection-rules.json",
+  "upstream_commit": "0dbd5c70c1b450db0872fc9141092c4c29ca5152",
   "upstream_pinned": false,
-  "upstream_version": "1.3.0",
-  "upstream_lastUpdated": "2026-11-24T00:00:00Z",
+  "upstream_version": "1.4.0",
+  "upstream_lastUpdated": "2026-12-16T00:00:00Z",
   "overlay_commit": "d9cc6c16f62b3cd57b27e6614dad094f2041d91d",
   "overlay_patterns_added": 3,
   "upstream_patterns_removed": 0,
   "overrides_keys": [],
-  "build_timestamp": "2026-11-25T05:21:37.820Z"
+  "build_timestamp": "2026-12-17T05:19:57.437Z"
 }
